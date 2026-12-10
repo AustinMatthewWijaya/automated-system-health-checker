@@ -1,0 +1,11 @@
+{
+    "expected_cpu": null,
+    "expected_gpu_contains": null,
+    "expected_bios_version": null,
+    "expected_os": null,
+    "expected_nvidia_driver": null,
+    "expected_python_major_minor": "3.12",
+    "min_ram_gib": 8,
+    "min_free_disk_gib": 10,
+    "max_gpu_temp_c": 85
+}
